@@ -67,6 +67,7 @@ To add an item to the list, follow this [guide](https://github.com/Code-Society-
 | Name        | Description |
 | ----------- | ----------- |
 | [Learn JavaScript Online](http://learnjavascript.online) | Free open-source site for learning modern JavaScript through lessons and practical methods |
+| [MDN Docs - Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) | The most complete documentation about javascript you can find on the internet (second only to W3 official docs). Also feature tutorials. |
 
 ## Elixir
 | Name | Description |
@@ -76,7 +77,12 @@ To add an item to the list, follow this [guide](https://github.com/Code-Society-
 | [Unofficial Style guide](https://github.com/christopheradams/elixir_style_guide) | Unofficial Elixir style guide |
 | [Code Smells in Elixir](https://github.com/lucasvegi/Elixir-Code-Smells/blob/main/etc/2023-emse-code-smells-elixir.pdf) | Understanding code smells in elixir functional language. |
 
-### Libraries and Frameworks
+## Kotlin
+| Name | Description |
+| ---- | ----------- |
+| [JetBrains Documentation](https://kotlinlang.org/docs/home.html) | Kotlin official documentation and tutorial to the Kotlin programming language. |
+
+## Libraries and Frameworks
 | Name | Description |
 | ---- | ----------- |
 | [Phoenix](https://www.phoenixframework.org/) | Full-Stack Web framework |
@@ -119,6 +125,11 @@ To add an item to the list, follow this [guide](https://github.com/Code-Society-
 | [Standford Cryptography I](https://www.coursera.org/learn/crypto) | Free online course from Stanford University covering the inner workings of cryptographic systems, secure communication, and real-world applications. |
 | [Cryptography Course by Dan Boneh](https://crypto.stanford.edu/~dabo/courses/OnlineCrypto/) | Free lectures and textbook for a comprehensive cryptography course, including security proofs and exercises. |
 
+## Computer Graphics
+| Name        | Description |
+| ----------- | ----------- |
+| [Learn OpenGL](https://learnopengl.com/) | A very beginner friendly tutorial to computer graphics concepts and the OpenGL standard. Tutorial is in C++ but can be folllowed using your favorite programming language with OpenGL bindings. |
+
 # Development
 ### Interpreters
 | Name        | Description |
@@ -155,6 +166,7 @@ To add an item to the list, follow this [guide](https://github.com/Code-Society-
 | [How to GraphQL](https://www.howtographql.com/) | Free open source tutorial to learn GraphQL |
 | [REST API Best practices](https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/) | Best practices for REST API design |
 | [The Copenhagen Book](https://thecopenhagenbook.com/) | The Copenhagen Book is a free, open-source guide for implementing authentication in web applications. |
+| [MDN Docs](https://developer.mozilla.org/en-US/) | Mozilla's documentation of web technologies. Has full documentation and a fair share of tutorial for most web technologies (HTML, CSS, Javascript, Web APIs, SVG, XML, Web Assembly and many others.) |
 
 ## Software Development
 | Name | Description |
